@@ -25,7 +25,8 @@ I’m continuously improving my skills, exploring new technologies, and working 
 3. Better Taste Cakes
   A responsive cake business website designed to showcase products and provide visitors with an attractive and user-friendly browsing experience.
   Technologies: HTML, CSS, JavaScript.
-4.A modern and responsive Job Portal Website designed to connect job seekers with potential employers.
+4. JobNest
+  A modern and responsive Job Portal Website designed to connect job seekers with potential employers.
   The platform allows users to explore job opportunities, search and filter available vacancies, view job descriptions, and submit applications. 
   Portfolio Website
 Visit my portfolio to explore my skills, projects, and development journey.
