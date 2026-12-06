@@ -1,6 +1,6 @@
+ # About Me:
 I’m a Full-Stack Web Developer passionate about building responsive, interactive, and user-friendly web applications. 
 I enjoy transforming ideas into functional digital experiences through clean code, creative design, and problem-solving.
- # About Me:
 I’m a developer with an interest in both frontend and backend development. 
 I enjoy building projects that combine attractive user interfaces with functional server-side applications and database management.
 I’m continuously improving my skills, exploring new technologies, and working on projects that strengthen my development experience.
