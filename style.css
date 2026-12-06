@@ -129,15 +129,37 @@ h2 {
   width: 350px;
   height: 350px;
   border-radius: 15%;
-  margin-left: 50px;
+  
   .hero-image-larry:hover{cursor: pointer;
     transition: transform 0.5s;
-    transform: translateX(75px);}
+    transform: translateX(45px);}
 }
 .hero-image-larry:active{
   transform: translateY(25px);
   transition: transform 0.3s;}
 
+  .resume-btn a {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 85px;
+  background: #7c3aed;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: 0.3s ease;
+}
+
+.resume-btn a:hover {
+  background: #2563eb;
+  transform: translateY(-7px);
+   transition: 0.3s;
+}
+
+.resume-btn a:active {
+  background: #789ff1;
+  transform: translateX(-13px);
+   transition: 0.3s;
+}
 .eyebrow {
   color: var(--accent);
   font-size: 0.8rem;
