@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"content="Full-Stack Web Developer building responsive
+   web experiences with JavaScript, Node.js, Express and MongoDB.">
+  <title>Full-Stack Developer | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header class="header">
+    <nav class="navbar container">
+      <a href="#home" class="logo">LaRRyDev<span>Portfolio.</span></a>
+
+      <button class="menu-toggle" id="menu-toggle"
+        aria-label="Open navigation" aria-expanded="false"
+        aria-controls="nav-links">☰</button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section container" id="home">
+      <div class="hero-content reveal">
+        <p class="eyebrow">FULL-STACK WEB DEVELOPER</p>
+        <h1> Turning ideas into
+          <span class="gradient-text">digital experiences.</span>
+        </h1>
+        <p class="hero-description">
+         I build beautiful interfaces, powerful backend systems, and
+          database-driven applications that solve real problems.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">View My Work ↗</a>
+          <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+
+        <div class="social-links">
+          <a href="https://github.com/larry3774"
+             target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/olanrewaju-ayodeji-1b2a0616a"
+             target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        </div>
+      </div>
+
+      <div class="hero-card reveal">
+        <div class="code-dots"><span></span><span></span><span></span></div>
+        <pre><code><span class="code-purple">const</span> developer = {
+    name: <span class="code-green">"Olanrewaju Ayodeji"</span>,
+    role: <span class="code-green">"Full-Stack"</span>,
+    frontend: [
+    <span class="code-green">"HTML"</span>,
+    <span class="code-green">"CSS"</span>,
+    <span class="code-green">"JavaScript"</span>
+    <span class="code-green">"React"</span>
+    ],
+  backend: [
+    <span class="code-green">"Node.js"</span>,
+    <span class="code-green">"Express.js"</span>
+    ],
+  database: <span class="code-green">"MongoDB"</span>
+  mindset: [
+    <span class="code-green">"Problem solving"</span>,
+    <span class="code-green">"Always learning"</span>,
+    <span class="code-green">"Grit and Debugging resilience"</span>
+    ]
+};</code></pre>
+
+    </div>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <p class="eyebrow">01 / ABOUT ME</p>
+      <h2>Who I am</h2>
+      <p class="section-description">
+        I'm a Junior full-stack web developer passionate about turning ideas into
+        functional digital experiences. I enjoy solving problems,
+        learning new technologies and creating websites that work
+        beautifully on every screen. 
+        I'm passionate about creating web experiences that look great and work reliably.
+        From responsive layouts and interactive features to server-side logic, REST APIs,
+       and database integration, I enjoy bringing an idea to life from start to finish.</p>
+      <div class="hero-image-larry">
+        <img src="Olanrewaju.jpeg" alt="Olanrewaju" class="hero-image-larry">
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <p class="eyebrow">02 / MY EXPERTISE</p>
+      <h2>Skills & Technologies</h2>
+
+      <div class="skills-grid">
+        <div class="skill-card"><span>🌐</span><h3>HTML5</h3><p>Semantic structure</p></div>
+        <div class="skill-card"><span>🎨</span><h3>CSS3</h3><p>Responsive layouts</p></div>
+        <div class="skill-card"><span>⚡</span><h3>JavaScript</h3><p>Interactive features</p></div>
+        <div class="skill-card"><span><img src="react icon.png" width="40px, height=40px"></span><h3>React</h3><p>JSX, components, props/state practice</p></div>
+        <div class="skill-card"><span>🔧</span><h3>Git & GitHub</h3><p>Version control</p></div>
+        <div class="skill-card"><span><img src="backend1.png" width="40px" height="40px"></span><h3>Backend</h3><p>Node.js, Express.js, Rest API, Routing.</p></div>
+        <div class="skill-card"><span><img src="data management icon.png" width="40px" height="40px"></span><h3>Database Management</h3><p>MongoDB, Mongoose</p></div>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <p class="eyebrow">03 / SELECTED WORK</p>
+      <h2>Projects I've Built</h2>
+      <p class="section-description">
+        A selection of projects that demonstrate my skills.
+      </p>
+
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-visual visual-one">01</div>
+          <div class="project-info">
+            <p class="project-type">TASK TRACKER WEBSITE</p>
+            <h3>A personal Task Tracker Application</h3>
+            <p>Developing a personal task management application</p>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>React.js</span><span>Node.js</span><span>Express.js</span><span>MongoDB</span></div>
+            <div class="project-links">
+              <a href="https://github.com/larry3774/personalTaskTracker"
+                 target="_blank" rel="noopener noreferrer">Source Code ↗</a>
+              <a href="https://personal-task-tracker-swart.vercel.app/"
+                 target="_blank" rel="noopener noreferrer">Live website ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-visual visual-one">02</div>
+          <div class="project-info">
+            <p class="project-type">BUSINESS WEBSITE</p>
+            <h3>Ronny's Treats</h3>
+            <p>A product showcase for yoghurt, parfait, cakes
+              and pastries, with an order form.</p>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            <div class="project-links">
+              <a href="https://github.com/larry3774/ronny_website"
+                 target="_blank" rel="noopener noreferrer">Source Code ↗</a>
+              <a href="https://ronnytreat.vercel.app/"
+                 target="_blank" rel="noopener noreferrer">Live website ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-visual visual-two">03</div>
+          <div class="project-info">
+            <p class="project-type">BUSINESS WEBSITE</p>
+            <h3>Better Taste Cakes</h3>
+            <p>A product showcase for sweet, creamy cakes, cupcakes
+              and pastries, with an order form.</p>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            <div class="project-links">
+              <a href="https://github.com/larry3774/Better_taste_website"
+                 target="_blank" rel="noopener noreferrer">Source Code ↗</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" id="contact">
+      <p class="eyebrow">04 / GET IN TOUCH</p>
+      <h2>Let's build something great.</h2>
+      <p class="section-description">
+        Have a project or opportunity? Send me a message.
+      </p>
+
+      <form id="contact-form" class="contact-form">
+        <label for="name">Your name</label>
+        <input type="text" id="name" name="name"
+          placeholder="Enter your name" required>
+
+        <label for="email">Your email</label>
+        <input type="email" id="email" name="email"
+          placeholder="you@email.com" required>
+
+        <label for="message">Your message</label>
+        <textarea id="message" name="message" rows="5"
+          placeholder="Tell me about your project..." required></textarea>
+
+        <button class="btn btn-primary" type="submit">Send Message ↗</button>
+        <p id="form-status" role="status" aria-live="polite"></p>
+      </form>
+      
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Olanrewaju Ayodeji. Built with HTML, CSS & JavaScript.</p>
+    <a href="#home">Back to top ↑</a>
+  </footer>
+</body>
+</html>
