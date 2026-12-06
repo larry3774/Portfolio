@@ -27,14 +27,11 @@ I’m continuously improving my skills, exploring new technologies, and working 
   Technologies: HTML, CSS, JavaScript.
 Portfolio Website
 Visit my portfolio to explore my skills, projects, and development journey.
-
 # Let’s Connect
-* GitHub: https://github.com/larry3774
+*Portfolio website: [https://olanrewajuayodeji.netlify.app]
+* GitHub: [https://github.com/larry3774]
 * LinkedIn: [linkedin.com/in/olanrewaju-ayodeji-1b2a0616a]
 * Email: [ayodejiolanrewaju15@gmail.com]
 # My Goal:
 To continue growing as a Full-Stack Web Developer by building meaningful applications, improving my technical skills, collaborating with other developers, and contributing to real-world projects.
 
-⸻
-
-⭐ Thank you for visiting my repository!
