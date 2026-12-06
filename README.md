@@ -31,7 +31,7 @@ I’m continuously improving my skills, exploring new technologies, and working 
   Portfolio Website
 Visit my portfolio to explore my skills, projects, and development journey.
 # Let’s Connect
-*Portfolio website: [https://olanrewajuayodeji.netlify.app]
+* Portfolio website: [https://olanrewajuayodeji.netlify.app]
 * GitHub: [https://github.com/larry3774]
 * LinkedIn: [linkedin.com/in/olanrewaju-ayodeji-1b2a0616a]
 * Email: [ayodejiolanrewaju15@gmail.com]
