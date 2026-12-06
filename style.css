@@ -320,9 +320,19 @@ h2 {
   font-weight: 800;
 }
 
+.visual-onee {
+  background: linear-gradient(135deg, #45586d, #3a572c);
+  color: #ebf5b1;
+}
+
 .visual-one {
-  background: linear-gradient(135deg, #342447, #191c31);
-  color: #d8b4fe;
+  background: linear-gradient(135deg, #63418b, #191c31);
+  color: #dfb1f5;
+}
+
+.visual-ones {
+  background: linear-gradient(135deg, #47243b, #192831);
+  color: #feb4d3;
 }
 
 .visual-two {
